@@ -45,7 +45,7 @@ document.getElementById('submit-btn').addEventListener('click', function() {
     fetch('https://script.google.com/macros/s/AKfycbxL2OPHWoKiCzVR7g8JbRx1SK6mjk0KvAomU31dZuzpOab8KtAmkYS5JhnjrErhl9fK/exec', {
         method: 'POST',
         headers: {
-            'Content-Type': 'application/json',
+            'Content-Type': 'text/plain;charset=utf-8',
         },
         body: JSON.stringify(responses)
     })
